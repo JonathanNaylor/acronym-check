@@ -1,0 +1,10 @@
+{
+  "id": "acronym-check",
+  "name": "Acronym Check",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.1",
+  "description": "Find acronyms that are never explained, used before they are explained, or explained but used only once.",
+  "author": "Jonathan Naylor",
+  "authorUrl": "https://www.theacademicpapers.co.uk/",
+  "isDesktopOnly": false
+}
